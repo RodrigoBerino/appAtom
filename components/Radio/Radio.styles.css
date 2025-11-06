@@ -1,0 +1,104 @@
+/**
+ * Radio Component Styles
+ * Baseado no Design System Atom
+ */
+
+.atom-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02, 8px);
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+.atom-radio--disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.atom-radio__input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  cursor: pointer;
+}
+
+.atom-radio__circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid var(--atom-radiobt-stroke-default);
+  border-radius: 50%;
+  background-color: var(--atom-radiobt-background-default);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.atom-radio--medium .atom-radio__circle {
+  width: 16px;
+  height: 16px;
+}
+
+.atom-radio--small .atom-radio__circle {
+  width: 16px;
+  height: 16px;
+}
+
+.atom-radio__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--atom-radiobt-content-active);
+  opacity: 0;
+  transform: scale(0);
+  transition: all 0.2s ease;
+}
+
+.atom-radio--checked .atom-radio__circle {
+  background-color: var(--atom-radiobt-background-active);
+  border-color: var(--atom-radiobt-background-active);
+}
+
+.atom-radio--checked .atom-radio__dot {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.atom-radio--disabled .atom-radio__circle {
+  background-color: var(--atom-radiobt-background-disable);
+  border-color: var(--atom-radiobt-background-disable);
+}
+
+.atom-radio--disabled.atom-radio--checked .atom-radio__circle {
+  background-color: var(--atom-radiobt-background-disableselected);
+  border-color: var(--atom-radiobt-background-disableselected);
+}
+
+.atom-radio--disabled .atom-radio__dot {
+  background-color: var(--atom-radiobt-content-disableselected);
+}
+
+.atom-radio__label {
+  font-family: var(--font-family-poppins);
+  font-size: var(--font-size-14, 14px);
+  font-weight: var(--font-weight-regular, 400);
+  line-height: var(--line-height-14, 14px);
+  color: var(--n-dark-700);
+}
+
+.atom-radio--disabled .atom-radio__label {
+  color: var(--n-grey-400);
+}
+
+.atom-radio:hover:not(.atom-radio--disabled) .atom-radio__circle {
+  border-color: var(--p-main-500);
+}
+
+.atom-radio:focus-within .atom-radio__circle {
+  outline: 2px solid var(--p-main-500);
+  outline-offset: 2px;
+}
+

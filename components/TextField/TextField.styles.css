@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../../tokens/design-tokens.css";
+
+@reference "../../app/globals.css";
+
+
+.textfield-root {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }  
+  
+
+.textfield-label {
+  @apply text-sm font-medium text-[var(--n-dark-800,#454545)];
+}
+
+.textfield-wrapper {
+  @apply relative flex items-center rounded-md transition-colors duration-150;
+  background-color: var(--n-light-0, #ffffff);
+  border: 1px solid var(--n-light-300, #e5e5e5);
+}
+
+.textfield-input {
+  @apply w-full bg-transparent outline-none text-[var(--n-dark-900,#3d3d3d)] placeholder-[var(--n-light-600,#b0b0b0)];
+}
+
+/* Sizes */
+.textfield-size-small .textfield-wrapper { @apply h-9 px-3; }
+.textfield-size-small .textfield-input { @apply text-sm; }
+
+.textfield-size-medium .textfield-wrapper { @apply h-10 px-3.5; }
+.textfield-size-medium .textfield-input { @apply text-base; }
+
+.textfield-size-large .textfield-wrapper { @apply h-12 px-4; }
+.textfield-size-large .textfield-input { @apply text-base; }
+
+/* Icons spacing */
+.textfield-has-left .textfield-input { @apply pl-2; }
+.textfield-has-right .textfield-input { @apply pr-2; }
+
+.textfield-icon-left { @apply absolute left-3 text-[var(--n-light-700,#9a9a9a)]; }
+.textfield-icon-right { @apply absolute right-3 text-[var(--n-light-700,#9a9a9a)]; }
+
+/* States */
+.textfield-state-default .textfield-wrapper { border-color: var(--n-light-300,#e5e5e5); }
+.textfield-state-hover .textfield-wrapper { border-color: var(--n-light-400,#d9d9d9); }
+.textfield-state-focused .textfield-wrapper { border-color: var(--p-main-500,#2f68ff); box-shadow: 0 0 0 3px color-mix(in oklab, var(--p-main-500) 20%, transparent); }
+.textfield-state-disabled { opacity: 0.6; }
+
+.textfield-state-error .textfield-wrapper { border-color: var(--error-main-500,#e5484d); }
+.textfield-state-success .textfield-wrapper { border-color: var(--success-main-500,#30a46c); }
+.textfield-state-warning .textfield-wrapper { border-color: var(--warning-main-500,#ffc53d); }
+
+/* Messages */
+.textfield-helper { @apply text-xs text-[var(--n-dark-700,#4f4f4f)]; }
+.textfield-error { @apply text-xs text-[var(--error-dark-700,#b71c1c)]; }
+.textfield-success { @apply text-xs text-[var(--success-dark-700,#1c6d4a)]; }
+.textfield-warning { @apply text-xs text-[var(--warning-dark-700,#a66a00)]; }
+
+/* Full width */
+.textfield-full { @apply w-full; }
+
+

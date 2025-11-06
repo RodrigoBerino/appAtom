@@ -1,0 +1,204 @@
+/**
+ * Design System Tokens - Atom
+ * Baseado no Design System do Figma
+ * https://www.figma.com/design/k5LMBt9ujMKfIYNBd8BeUV/Design-System---Atom
+ */
+
+:root {
+  /* Primary Colors */
+  --p-main-400: #ff9137;
+  --p-main-500: #ff7e24;
+  --p-main-300: #ffba70;
+  --p-light-200: #ffd7a8;
+  --p-light-50: #fff7ed;
+  --p-dark-700: #c73f07;
+
+  /* Secondary Colors */
+  --s-dark-700: #0075ff;
+  --s-dark-950: #0E305D;
+  --s-dark-975: #061026;
+  --s-light-100: #d6f1ff;
+  --s-light-50: #edfaff;
+
+  /* Neutral Colors */
+  --n-dark-950: #0c0c0c;
+  --n-dark-900: #3d3d3d;
+  --n-dark-800: #454545;
+  --n-dark-700: #4f4f4f;
+  --n-dark-500: #6d6d6d;
+  --n-grey-400: #888888;
+  --n-grey-300: #b0b0b0;
+  --n-grey-200: #d1d1d1;
+  --n-light-100: #e7e7e7;
+  --n-light-50: #f6f6f6;
+  --n-light-0: #ffffff;
+  --n-ligh-100: #e7e7e7; /* Typo no design system original */
+
+  /* Error Colors */
+  --error-dark-700: #bc191c;
+  --error-main-300: #fea3a4;
+  --error-light-100: #fee2e2;
+  --error-light-200: #ffc9ca;
+
+  /* Success Colors */
+  --success-light: #c1f1cb;
+
+  /* Spacing Tokens */
+  --spacing-00: 0px;
+  --spacing-01: 4px;
+  --spacing-02: 8px;
+  --spacing-03: 12px;
+  --spacing-04: 16px;
+  --spacing-05: 24px;
+  --spacing-06: 32px;
+  --spacing-08: 64px;
+  --spacing-10: 120px;
+
+  /* Corner Radius Tokens */
+  --corner-radius-00: 0px;
+  --corner-radius-01: 4px;
+  --corner-radius-02: 8px;
+  --corner-radius-03: 16px;
+  --corner-radius-04: 8px;
+  --corner-radius-05: 32px;
+
+  /* Button Tokens - Primary */
+  --atom-button-primary-background-default: var(--p-main-400);
+  --atom-button-primary-background-hover: var(--p-main-300);
+  --atom-button-primary-background-foccus: var(--p-main-300);
+  --atom-button-primary-background-selected: var(--p-main-500);
+  --atom-button-primary-background-disable: var(--p-light-200);
+  --atom-button-primary-background-load: var(--p-main-300);
+  --atom-button-primary-content-default: var(--n-dark-950);
+  --atom-button-primary-content-hover: var(--n-dark-950);
+  --atom-button-primary-content-foccus: var(--n-dark-950);
+  --atom-button-primary-content-selected: var(--n-dark-950);
+  --atom-button-primary-content-disable: var(--n-dark-500);
+  --atom-button-primary-content-load: var(--n-dark-950);
+
+  /* Button Tokens - Secondary */
+  --atom-button-secondary-background-default: transparent;
+  --atom-button-secondary-background-hover: var(--s-light-100);
+  --atom-button-secondary-background-foccus: var(--s-light-100);
+  --atom-button-secondary-background-selected: var(--s-light-100);
+  --atom-button-secondary-background-disable: var(--s-light-50);
+  --atom-button-secondary-background-load: var(--s-light-100);
+  --atom-button-secondary-stroke-default: var(--s-dark-700);
+  --atom-button-secondary-stroke-hover: var(--s-dark-700);
+  --atom-button-secondary-stroke-foccus: var(--s-dark-700);
+  --atom-button-secondary-stroke-selected: var(--s-dark-700);
+  --atom-button-secondary-stroke-load: var(--s-dark-700);
+  --atom-button-secondary-content-default: var(--s-dark-700);
+  --atom-button-secondary-content-hover: var(--s-dark-700);
+  --atom-button-secondary-content-foccus: var(--s-dark-700);
+  --atom-button-secondary-content-selected: var(--s-dark-700);
+  --atom-button-secondary-content-disable: var(--n-grey-300);
+  --atom-button-secondary-content-load: var(--s-dark-700);
+
+  /* Button Tokens - Tertiary */
+  --atom-button-tertiary-background-default: transparent;
+  --atom-button-tertiary-background-hover: var(--n-light-100);
+  --atom-button-tertiary-background-foccus: var(--n-light-100);
+  --atom-button-tertiary-background-selected: var(--n-light-100);
+  --atom-button-tertiary-background-disable: var(--n-light-100);
+  --atom-button-tertiary-background-load: var(--n-light-100);
+  --atom-button-tertiary-stroke-default: var(--n-grey-200);
+  --atom-button-tertiary-stroke-hover: var(--n-grey-200);
+  --atom-button-tertiary-stroke-foccus: var(--n-grey-200);
+  --atom-button-tertiary-stroke-selected: var(--n-grey-200);
+  --atom-button-tertiary-stroke-active: var(--n-grey-200);
+  --atom-button-tertiary-stroke-disable: var(--n-grey-200);
+  --atom-button-tertiary-content-default: var(--n-dark-700);
+  --atom-button-tertiary-content-hover: var(--n-dark-700);
+  --atom-button-tertiary-content-foccus: var(--n-dark-700);
+  --atom-button-tertiary-content-selected: var(--n-dark-700);
+  --atom-button-tertiary-content-disable: var(--n-grey-300);
+  --atom-button-tertiary-content-load: var(--n-dark-700);
+
+  /* Button Tokens - Quaternary */
+  --atom-button-quaternary-background-default: transparent;
+  --atom-button-quarternary-background-hover: var(--n-light-100);
+  --atom-button-quarternary-background-foccus: var(--n-light-100);
+  --atom-button-quarternary-bg-selected: var(--n-light-100);
+  --atom-button-quaternary-content-default: var(--n-dark-700);
+  --atom-button-quaternary-content-hover: var(--n-dark-700);
+  --atom-button-quaternary-content-foccus: var(--n-dark-700);
+  --atom-button-quaternary-content-selected: var(--n-dark-700);
+  --atom-button-quaternary-content-disable: var(--n-grey-300);
+  --atom-button-quaternary-content-load: var(--n-dark-700);
+
+  /* Button Tokens - Delete */
+  --atom-button-delete-background-default: transparent;
+  --atom-button-delete-background-hover: var(--error-light-100);
+  --atom-button-delete-background-foccus: var(--error-light-100);
+  --atom-button-delete-background-selected: var(--error-light-100);
+  --atom-button-delete-background-disable: var(--error-light-100);
+  --atom-button-delete-background-load: var(--error-light-100);
+  --atom-button-delete-content-default: var(--error-dark-700);
+  --atom-button-delete-content-hover: var(--error-dark-700);
+  --atom-button-delete-content-foccus: var(--error-dark-700);
+  --atom-button-delete-content-selected: var(--error-dark-700);
+  --atom-button-delete-content-disable: var(--error-main-300);
+  --atom-button-delete-content-load: var(--error-dark-700);
+
+  /* Checkbox Tokens */
+  --atom-checkboxbt-background-default: var(--n-light-0);
+  --atom-checkboxbt-background-active: var(--p-main-500);
+  --atom-checkboxbt-background-disable: var(--n-grey-200);
+  --atom-checkboxbt-background-selectedisable: var(--p-main-300);
+  --atom-checkboxbt-stroke-default: var(--n-grey-400);
+  --atom-checkboxbt-stroke-disable: var(--n-grey-200);
+  --atom-checkbox-content-active: var(--n-light-0);
+  --atom-checkbox-content-selectedisable: var(--n-light-0);
+
+  /* Radio Tokens */
+  --atom-radiobt-background-default: var(--n-light-0);
+  --atom-radiobt-background-active: var(--p-main-500);
+  --atom-radiobt-background-disable: var(--n-grey-200);
+  --atom-radiobt-background-disableselected: var(--p-main-300);
+  --atom-radiobt-stroke-default: var(--n-grey-400);
+  --atom-radiobt-content-active: var(--n-light-0);
+  --atom-radiobt-content-disableselected: var(--n-light-0);
+
+  /* Switch Tokens */
+  --atom-switchbt-background-default: var(--n-light-0);
+  --atom-switchbt-background-active: var(--p-main-500);
+  --atom-switchbt-background-disable: var(--n-ligh-100);
+  --atom-switchbt-background-selecteddisable: var(--p-main-300);
+  --atom-switchbt-stroke-default: var(--n-grey-400);
+  --atom-switchbt-stroke-disable: var(--n-grey-200);
+  --atom-switchbt-content-default: var(--n-grey-400);
+  --atom-switchbt-content-active: var(--n-light-0);
+  --atom-switch-content-disable: var(--n-grey-200);
+  --atom-switchbt-content-selecteddisable: var(--n-light-0);
+
+  /* Link Button Tokens */
+  --atom-linkbt-content-default: var(--s-dark-700);
+  --atom-linkbt-content-default-2: var(--n-grey-300);
+
+  /* Close Button Tokens */
+  --atom-closebt-background-hover: var(--n-light-100);
+  --atom-closebt-content-default: var(--n-dark-950);
+  --atom-closebt-content-hover: var(--n-dark-950);
+
+  /* Remove Button Tokens */
+  --atom-removebt-background-hover: var(--error-light-200);
+  --atom-removebt-content-hover: var(--n-dark-950);
+
+  /* Typography Tokens */
+  --font-family-poppins: 'Poppins', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-20: 20px;
+  --font-size-24: 24px;
+  --font-size-48: 48px;
+  --line-height-14: 14px;
+  --line-height-16: 16px;
+  --line-height-1-5: 1.5;
+  --line-height-1-2: 1.2;
+}
+

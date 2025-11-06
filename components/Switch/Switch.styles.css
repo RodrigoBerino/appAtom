@@ -1,0 +1,116 @@
+/**
+ * Switch Component Styles
+ * Baseado no Design System Atom
+ */
+
+.atom-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02, 8px);
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+.atom-switch--disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.atom-switch__input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  cursor: pointer;
+}
+
+.atom-switch__track {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  border: 1px solid var(--atom-switchbt-stroke-default);
+  border-radius: var(--corner-radius-03, 16px);
+  background-color: var(--atom-switchbt-background-default);
+  transition: all 0.2s ease;
+  position: relative;
+  padding: 2px;
+}
+
+.atom-switch--medium .atom-switch__track {
+  width: 38px;
+  height: 20px;
+}
+
+.atom-switch--small .atom-switch__track {
+  width: 32px;
+  height: 16px;
+}
+
+.atom-switch__thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: var(--corner-radius-05, 32px);
+  background-color: var(--atom-switchbt-content-default);
+  transition: all 0.2s ease;
+  transform: translateX(0);
+}
+
+.atom-switch--small .atom-switch__thumb {
+  width: 12px;
+  height: 12px;
+}
+
+.atom-switch--checked .atom-switch__track {
+  background-color: var(--atom-switchbt-background-active);
+  border-color: transparent;
+}
+
+.atom-switch--checked .atom-switch__thumb {
+  background-color: var(--atom-switchbt-content-active);
+  transform: translateX(18px);
+}
+
+.atom-switch--small.atom-switch--checked .atom-switch__thumb {
+  transform: translateX(14px);
+}
+
+.atom-switch--disabled .atom-switch__track {
+  background-color: var(--atom-switchbt-background-disable);
+  border-color: var(--atom-switchbt-stroke-disable);
+}
+
+.atom-switch--disabled .atom-switch__thumb {
+  background-color: var(--atom-switch-content-disable);
+}
+
+.atom-switch--disabled.atom-switch--checked .atom-switch__track {
+  background-color: var(--atom-switchbt-background-selecteddisable);
+  border-color: transparent;
+}
+
+.atom-switch--disabled.atom-switch--checked .atom-switch__thumb {
+  background-color: var(--atom-switchbt-content-selecteddisable);
+}
+
+.atom-switch__label {
+  font-family: var(--font-family-poppins);
+  font-size: var(--font-size-14, 14px);
+  font-weight: var(--font-weight-regular, 400);
+  line-height: var(--line-height-14, 14px);
+  color: var(--n-dark-700);
+}
+
+.atom-switch--disabled .atom-switch__label {
+  color: var(--n-grey-400);
+}
+
+.atom-switch:hover:not(.atom-switch--disabled) .atom-switch__track {
+  border-color: var(--p-main-500);
+}
+
+.atom-switch:focus-within .atom-switch__track {
+  outline: 2px solid var(--p-main-500);
+  outline-offset: 2px;
+}
+
